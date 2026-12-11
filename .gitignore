@@ -1,0 +1,6 @@
+.env
+__pycache__/
+/dist/
+/build/
+/SyncTool.spec
+/SyncTool.exe

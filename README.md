@@ -1,2 +1,1 @@
-# drive-aws-sync
-Sync files between local drives and AWS 
+![Drive AWS Sync — project overview, folders, mirror behavior, bucket scans, and permanent cloud deletion](overview.svg)
